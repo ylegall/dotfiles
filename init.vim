@@ -88,7 +88,9 @@ map <leader>b :History<CR>
 nnoremap <C-p> :Files<CR>
 
 " paste mode
-set pastetoggle=<F3>
+if !has('nvim')
+  set pastetoggle=<F3>
+endif
 
 " indent line
 let g:indentLine_char = '┆' "┆︙
